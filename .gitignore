@@ -9,4 +9,5 @@ coverage.xml
 htmlcov/
 dist/
 build/
+site/
 *.egg-info/
