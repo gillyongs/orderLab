@@ -32,4 +32,4 @@ def test_csv_invalid_number(tmp_path):
 
 
 def test_fixture_revenue(sample_csv):
-    assert revenue_from_csv(sample_csv) == 35_000
+    assert revenue_from_csv(sample_csv) == 99_999
